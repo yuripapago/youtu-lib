@@ -21,6 +21,7 @@ YouTube 영상으로 배운 기술 지식을 **다시 꺼내 쓸 수 있는 마�
 | LLM·프롬프트 | [요즘 일잘러들은 PPT, HTML+모션그래픽으로 만듭니다 — 마스터 프롬프트와 초안→수정→모션 3단계](topics/llm/2026-11-22-html-slides-master-prompt.md) | [byShnblO4Oc](https://www.youtube.com/watch?v=byShnblO4Oc) | 15:12 | 2026-11-22 |
 | AI 에이전트 | [코드 탐색 토큰 94% 절감? AI에게 코드 지도를 쥐여 주는 'Gortex' 완벽 정리 — Tree-sitter·LSP·MCP 기반 코드 지식 그래프](topics/agentic-ai/2026-11-30-gortex-code-graph-token-savings.md) | [NDyzH0aPioc](https://youtu.be/NDyzH0aPioc) | 7:08 | 2026-11-30 |
 | LLM·프롬프트 | [LLM Wiki 하나로 GitHub이 2주 만에 뒤집힌 이유 — 카파시의 '지식 컴파일러' 패턴과 RAG 비교](topics/llm/2026-11-30-llm-wiki-karpathy-pattern.md) | [0vesaDsVX-Q](https://youtu.be/0vesaDsVX-Q) | 10:16 | 2026-11-30 |
+| 알고리즘 | [오픈AI가 제시한 새로운 행렬 곱셈 — 57년 기록 경쟁이 '지수 9/4'에서 끝난다는 원고](topics/algorithm/2026-12-02-openai-matrix-multiplication-9-4.md) | [gTFnkKgptXk](https://youtu.be/gTFnkKgptXk) | 13:13 | 2026-12-02 |
 
 > 새 문서를 추가하면 이 표에 한 줄을 추가합니다. (분류는 `topics/` 아래 폴더명과 맞춥니다.)
 
@@ -44,6 +45,7 @@ YouTube 영상으로 배운 기술 지식을 **다시 꺼내 쓸 수 있는 마�
 | `agentic-ai` | AI 에이전트 설계·평가·운영, 에이전트 프레임워크 |
 | `llm` | 모델 활용, 프롬프트·컨텍스트 엔지니어링, RAG |
 | `backend` | 언어·프레임워크, 비동기, 데이터, 아키텍처 |
+| `algorithm` | 알고리즘·계산 복잡도, 수학적 기반, 성능 이론 |
 | `infra` | 배포·컨테이너·관측·보안 |
 
 ---
