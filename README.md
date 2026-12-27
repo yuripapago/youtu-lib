@@ -24,6 +24,7 @@ YouTube 영상으로 배운 기술 지식을 **다시 꺼내 쓸 수 있는 마�
 | 알고리즘 | [오픈AI가 제시한 새로운 행렬 곱셈 — 57년 기록 경쟁이 '지수 9/4'에서 끝난다는 원고](topics/algorithm/2026-12-02-openai-matrix-multiplication-9-4.md) | [gTFnkKgptXk](https://youtu.be/gTFnkKgptXk) | 13:13 | 2026-12-02 |
 | AI 에이전트 | [피클·클로드·코덱스·제미나이가 한 마을에서 협업 — 도트 관제 앱 '에이전트빌리지'와 피클 우체통](topics/agentic-ai/2026-12-16-agent-village-pickle-claude-codex-gemini.md) | [o2R1D0aa3VM](https://youtu.be/o2R1D0aa3VM) | 23:44 | 2026-12-16 |
 | AI 에이전트 | [클로드 야근시키는 픽셀 아트 — 스프라이트 시트 없이 빛을 계산하는 도트 에이전트 스킬 'pixelcore' 실전 시연](topics/agentic-ai/2026-12-27-pixelcore-lit-pixel-art-agent-skill.md) | [CQwBBPhVxgs](https://youtu.be/CQwBBPhVxgs) | 4:09 | 2026-12-27 |
+| 커리어 | [AI 시대에 성공하는 방법 — 지시 수행형 인재의 소멸, '오타쿠'의 부상, 그리고 MMF(Me-Market Fit)](topics/career/2026-12-27-ai-era-success-otaku-mmf.md) | [lfTTaUvSUOk](https://youtu.be/lfTTaUvSUOk) | 5:26 | 2026-12-27 |
 
 > 새 문서를 추가하면 이 표에 한 줄을 추가합니다. (분류는 `topics/` 아래 폴더명과 맞춥니다.)
 
