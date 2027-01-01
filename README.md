@@ -25,6 +25,7 @@ YouTube 영상으로 배운 기술 지식을 **다시 꺼내 쓸 수 있는 마�
 | AI 에이전트 | [피클·클로드·코덱스·제미나이가 한 마을에서 협업 — 도트 관제 앱 '에이전트빌리지'와 피클 우체통](topics/agentic-ai/2026-12-16-agent-village-pickle-claude-codex-gemini.md) | [o2R1D0aa3VM](https://youtu.be/o2R1D0aa3VM) | 23:44 | 2026-12-16 |
 | AI 에이전트 | [클로드 야근시키는 픽셀 아트 — 스프라이트 시트 없이 빛을 계산하는 도트 에이전트 스킬 'pixelcore' 실전 시연](topics/agentic-ai/2026-12-27-pixelcore-lit-pixel-art-agent-skill.md) | [CQwBBPhVxgs](https://youtu.be/CQwBBPhVxgs) | 4:09 | 2026-12-27 |
 | 커리어 | [AI 시대에 성공하는 방법 — 지시 수행형 인재의 소멸, '오타쿠'의 부상, 그리고 MMF(Me-Market Fit)](topics/career/2026-12-27-ai-era-success-otaku-mmf.md) | [lfTTaUvSUOk](https://youtu.be/lfTTaUvSUOk) | 5:26 | 2026-12-27 |
+| 3D 그래픽스 | [산타 카리나 3D 가우시안 스플래팅 — 팬 영상 4개로 점 93만 개를 학습해 없던 각도에서 다시 찍기](topics/graphics-3d/2027-01-01-santa-karina-3d-gaussian-splatting.md) | [UXG_6eHZvEU](https://youtu.be/UXG_6eHZvEU) | 10:11 | 2027-01-01 |
 
 > 새 문서를 추가하면 이 표에 한 줄을 추가합니다. (분류는 `topics/` 아래 폴더명과 맞춥니다.)
 
@@ -50,6 +51,7 @@ YouTube 영상으로 배운 기술 지식을 **다시 꺼내 쓸 수 있는 마�
 | `backend` | 언어·프레임워크, 비동기, 데이터, 아키텍처 |
 | `algorithm` | 알고리즘·계산 복잡도, 수학적 기반, 성능 이론 |
 | `infra` | 배포·컨테이너·관측·보안 |
+| `graphics-3d` | 3D 그래픽스·렌더링·컴퓨터 비전(3D 재구성, 가우시안 스플래팅, 뷰 합성) |
 
 ---
 
